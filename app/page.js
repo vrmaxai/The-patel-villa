@@ -1125,7 +1125,7 @@ END:VCARD`;
         </div>
 
         {/* =========================================
-            QUICK ACTIONS (SCULPTED 3D COASTAL PEARL & TEAL BUTTONS)
+            QUICK ACTIONS (SCULPTED 3D WARM CREAM & MAROON BUTTONS)
             ========================================= */}
         <div className="quick-actions-card">
           <div className="soft-action-grid">
@@ -1885,7 +1885,7 @@ END:VCARD`;
         }
 
         /* =========================================
-           MAIN LAYOUT
+           MAIN LAYOUT + LOGO
            ========================================= */
 
         .soft-luxury-viewport {
@@ -1930,7 +1930,7 @@ END:VCARD`;
           height: 96px;
           border-radius: 50%;
           background: linear-gradient(145deg, #9b2c3f, #6a1424);
-          overflow: visible;
+          overflow: hidden;
           display: grid;
           place-items: center;
           margin: 8px 0 14px;
@@ -1939,10 +1939,42 @@ END:VCARD`;
           border: 1.5px solid #e3bf78;
           box-shadow:
             0 0 0 5px #ffffff,
-            0 0 0 6.5px rgba(201, 153, 63, 0.48),
-            0 12px 26px rgba(122, 28, 46, 0.22),
-            0 3px 9px rgba(122, 28, 46, 0.1);
+            0 0 0 6.5px rgba(201, 153, 63, 0.52),
+            0 12px 26px rgba(122, 28, 46, 0.24),
+            0 3px 9px rgba(122, 28, 46, 0.12);
           transition: transform 0.2s ease;
+        }
+
+        .logo-circle-container:active {
+          transform: scale(0.96);
+        }
+
+        .logo-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          border-radius: 50%;
+          display: block;
+          user-select: none;
+          -webkit-user-drag: none;
+        }
+
+        .logo-monogram {
+          font-family: "Playfair Display", Georgia, serif;
+          font-size: 32px;
+          font-weight: 800;
+          letter-spacing: 1px;
+          color: #fff3dc;
+        }
+
+        @keyframes floatLogo {
+          0%,
+          100% {
+            transform: translate3d(0, 0, 0);
+          }
+          50% {
+            transform: translate3d(0, -6px, 0);
+          }
         }
 
         /* =========================================
@@ -2089,20 +2121,6 @@ END:VCARD`;
           text-shadow: 0 1px 2px rgba(201, 153, 63, 0.35);
         }
 
-        .chip-hint {
-          display: inline-block;
-          text-align: center;
-          font-size: 10px;
-          font-weight: 700;
-          color: #5a1d28;
-          background: rgba(255, 253, 250, 0.93);
-          border: 1px solid rgba(201, 153, 63, 0.6);
-          border-radius: 999px;
-          padding: 3.5px 13px;
-          box-shadow: 0 4px 10px rgba(74, 15, 26, 0.14);
-          margin: 4px 0 9px;
-        }
-
         .experience-tracker-title {
           position: relative;
           z-index: 1;
@@ -2117,77 +2135,18 @@ END:VCARD`;
           border-bottom: 1px solid rgba(201, 153, 63, 0.48);
         }
 
-        .brand-serif-subtitle {
-          font-family: "Playfair Display", Georgia, serif;
-          font-style: italic;
-          font-size: 12px;
-          font-weight: 600;
-          color: var(--gold);
-          margin: 0 0 4px;
-        }
-
-        .royal-shahi-divider {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          width: 80%;
-          margin: 2px auto 6px;
-          gap: 10px;
-        }
-
-        .divider-line {
-          flex: 1;
-          height: 1px;
-          background: linear-gradient(90deg, transparent, #c9993f, transparent);
-        }
-
-        .divider-crest {
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          color: var(--gold);
-          animation: crestPulse 3s ease-in-out infinite;
-        }
-
-        @keyframes crestPulse {
-          0%,
-          100% {
-            transform: scale(1);
-            opacity: 0.85;
-          }
-          50% {
-            transform: scale(1.1);
-            opacity: 1;
-          }
-        }
-
-        .stars-cluster {
-          display: flex;
-          gap: 4px;
-          color: #c9993f;
-          font-size: 14px;
-          line-height: 1;
-          margin: 0 0 3px;
-          text-shadow: 0 1px 2px rgba(201, 153, 63, 0.3);
-        }
-
         .chip-hint {
+          display: inline-block;
           text-align: center;
           font-size: 10px;
-          color: #9e8d80;
-          margin: 2px 0 8px;
-        }
-
-        .experience-tracker-title {
-          display: inline-block;
-          font-size: 8.5px;
-          font-weight: 800;
-          letter-spacing: 2px;
-          color: var(--muted);
-          text-transform: uppercase;
-          margin: 0 auto 7px;
-          padding: 0 10px 3px;
-          border-bottom: 1px solid rgba(201, 153, 63, 0.42);
+          font-weight: 700;
+          color: #5a1d28;
+          background: rgba(255, 253, 250, 0.93);
+          border: 1px solid rgba(201, 153, 63, 0.6);
+          border-radius: 999px;
+          padding: 3.5px 13px;
+          box-shadow: 0 4px 10px rgba(74, 15, 26, 0.14);
+          margin: 4px 0 9px;
         }
 
         .floating-pills-cloud {
