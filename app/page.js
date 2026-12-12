@@ -582,14 +582,14 @@ END:VCARD`;
     }
   }
 
-  // Matches dark Midnight Navy intro backdrop before hydration so there is ZERO white flash
+  // Matches dark Royal Maroon intro backdrop before hydration so there is ZERO white flash
   if (!mounted) {
     return (
       <div
         style={{
           minHeight: "100vh",
           background:
-            "radial-gradient(circle at 50% 42%, #142c57 0%, #091833 58%, #040b18 100%)",
+            "radial-gradient(circle at 50% 42%, #591120 0%, #360812 58%, #1c0308 100%)",
         }}
       />
     );
@@ -598,8 +598,8 @@ END:VCARD`;
   return (
     <main className="soft-luxury-viewport">
       {/* =========================================
-          OPENING-ONLY 2.1-SECOND LUXURY NAVY HOTEL & CHAMPAGNE DAWN INTRO
-          Deep Midnight Navy + Brushed Champagne Gold + Illuminated Boutique Villa
+          OPENING-ONLY 2.1-SECOND ROYAL MAROON & CHAMPAGNE GOLD VILLA INTRO
+          Warm Cream + Royal Maroon + Champagne Gold Boutique Hotel Facade
           ========================================= */}
       {showIntro && (
         <div
@@ -620,14 +620,14 @@ END:VCARD`;
               <span className="villa-halo ring-1"></span>
               <span className="villa-halo ring-2"></span>
 
-              {/* 3D Modern Boutique Villa + Luminous Champagne-Navy Horizon */}
+              {/* 3D Modern Boutique Villa + Luminous Champagne-Gold Horizon */}
               <div className="villa-svg-model">
                 <svg viewBox="0 0 248 176" width="230" height="164" fill="none">
                   <defs>
                     <radialGradient id="champagneDawn" cx="50%" cy="50%" r="50%">
-                      <stop offset="0%" stopColor="#fff9e8" />
-                      <stop offset="52%" stopColor="#e3c284" />
-                      <stop offset="100%" stopColor="#1e4280" stopOpacity="0.1" />
+                      <stop offset="0%" stopColor="#fff8e6" />
+                      <stop offset="52%" stopColor="#e3bf78" />
+                      <stop offset="100%" stopColor="#7a1c2e" stopOpacity="0.12" />
                     </radialGradient>
                     <linearGradient
                       id="villaLinenStone"
@@ -637,19 +637,19 @@ END:VCARD`;
                       y2="148"
                       gradientUnits="userSpaceOnUse"
                     >
-                      <stop offset="0%" stopColor="#ffffff" />
-                      <stop offset="55%" stopColor="#eef3fa" />
-                      <stop offset="100%" stopColor="#c7d5ea" />
+                      <stop offset="0%" stopColor="#fffdfb" />
+                      <stop offset="55%" stopColor="#f8f1ea" />
+                      <stop offset="100%" stopColor="#e5d4be" />
                     </linearGradient>
                     <linearGradient
-                      id="villaNavyWing"
+                      id="villaMaroonWing"
                       x1="0"
                       y1="0"
                       x2="1"
                       y2="1"
                     >
-                      <stop offset="0%" stopColor="#1e407a" />
-                      <stop offset="100%" stopColor="#0b1d3d" />
+                      <stop offset="0%" stopColor="#9b2c3f" />
+                      <stop offset="100%" stopColor="#4a0f1a" />
                     </linearGradient>
                     <linearGradient
                       id="champagneFloorLine"
@@ -660,9 +660,9 @@ END:VCARD`;
                       gradientUnits="userSpaceOnUse"
                     >
                       <stop offset="0%" stopColor="transparent" />
-                      <stop offset="28%" stopColor="#7aa6e8" />
-                      <stop offset="50%" stopColor="#f2d598" />
-                      <stop offset="72%" stopColor="#7aa6e8" />
+                      <stop offset="28%" stopColor="#c9993f" />
+                      <stop offset="50%" stopColor="#fff3dc" />
+                      <stop offset="72%" stopColor="#c9993f" />
                       <stop offset="100%" stopColor="transparent" />
                     </linearGradient>
                   </defs>
@@ -683,19 +683,19 @@ END:VCARD`;
                     cy="152"
                     rx="92"
                     ry="9"
-                    fill="#020814"
+                    fill="#140206"
                     opacity="0.68"
                   />
 
-                  {/* Left & Right Midnight Navy Boutique Wings */}
+                  {/* Left & Right Royal Maroon Boutique Wings */}
                   <rect
                     x="54"
                     y="92"
                     width="32"
                     height="56"
                     rx="6"
-                    fill="url(#villaNavyWing)"
-                    stroke="#d8ba82"
+                    fill="url(#villaMaroonWing)"
+                    stroke="#e3bf78"
                     strokeWidth="1.2"
                   />
                   <rect
@@ -704,8 +704,8 @@ END:VCARD`;
                     width="32"
                     height="56"
                     rx="6"
-                    fill="url(#villaNavyWing)"
-                    stroke="#d8ba82"
+                    fill="url(#villaMaroonWing)"
+                    stroke="#e3bf78"
                     strokeWidth="1.2"
                   />
                   <rect x="62" y="104" width="16" height="12" rx="2.5" fill="#fff6e0" opacity="0.92" />
@@ -713,7 +713,7 @@ END:VCARD`;
                   <rect x="170" y="104" width="16" height="12" rx="2.5" fill="#fff6e0" opacity="0.92" />
                   <rect x="170" y="124" width="16" height="12" rx="2.5" fill="#fff6e0" opacity="0.84" />
 
-                  {/* Main Multi-Storey Pearl-White Villa Tower */}
+                  {/* Main Multi-Storey Warm-Cream Villa Tower */}
                   <rect
                     x="84"
                     y="28"
@@ -721,19 +721,19 @@ END:VCARD`;
                     height="120"
                     rx="9"
                     fill="url(#villaLinenStone)"
-                    stroke="#ffffff"
+                    stroke="#fffdfb"
                     strokeWidth="1.6"
                   />
 
                   {/* Modern Illuminated Floor Windows */}
-                  <rect x="96" y="40" width="22" height="12" rx="2.5" fill="#0f2347" stroke="#ffffff" strokeWidth="1" />
-                  <rect x="130" y="40" width="22" height="12" rx="2.5" fill="#0f2347" stroke="#ffffff" strokeWidth="1" />
+                  <rect x="96" y="40" width="22" height="12" rx="2.5" fill="#4a0f1a" stroke="#fffdfb" strokeWidth="1" />
+                  <rect x="130" y="40" width="22" height="12" rx="2.5" fill="#4a0f1a" stroke="#fffdfb" strokeWidth="1" />
 
-                  <rect x="96" y="60" width="22" height="12" rx="2.5" fill="#0f2347" stroke="#ffffff" strokeWidth="1" />
-                  <rect x="130" y="60" width="22" height="12" rx="2.5" fill="#0f2347" stroke="#ffffff" strokeWidth="1" />
+                  <rect x="96" y="60" width="22" height="12" rx="2.5" fill="#4a0f1a" stroke="#fffdfb" strokeWidth="1" />
+                  <rect x="130" y="60" width="22" height="12" rx="2.5" fill="#4a0f1a" stroke="#fffdfb" strokeWidth="1" />
 
-                  <rect x="96" y="80" width="22" height="12" rx="2.5" fill="#0f2347" stroke="#ffffff" strokeWidth="1" />
-                  <rect x="130" y="80" width="22" height="12" rx="2.5" fill="#0f2347" stroke="#ffffff" strokeWidth="1" />
+                  <rect x="96" y="80" width="22" height="12" rx="2.5" fill="#4a0f1a" stroke="#fffdfb" strokeWidth="1" />
+                  <rect x="130" y="80" width="22" height="12" rx="2.5" fill="#4a0f1a" stroke="#fffdfb" strokeWidth="1" />
 
                   {/* Signature Canopy Signboard Bar */}
                   <rect
@@ -742,8 +742,8 @@ END:VCARD`;
                     width="88"
                     height="12"
                     rx="4"
-                    fill="#0a1a36"
-                    stroke="#e3c284"
+                    fill="#4a0f1a"
+                    stroke="#e3bf78"
                     strokeWidth="1.2"
                   />
                   <line
@@ -763,13 +763,13 @@ END:VCARD`;
                     width="28"
                     height="28"
                     rx="4"
-                    fill="#0f2347"
-                    stroke="#e3c284"
+                    fill="#5a1020"
+                    stroke="#e3bf78"
                     strokeWidth="1.3"
                   />
-                  <line x1="124" y1="120" x2="124" y2="148" stroke="#e3c284" strokeWidth="1" />
+                  <line x1="124" y1="120" x2="124" y2="148" stroke="#e3bf78" strokeWidth="1" />
 
-                  {/* Soft Shimmering Coastal Reflection */}
+                  {/* Soft Shimmering Champagne Reflection */}
                   <path
                     d="M36 156Q80 150 124 156T212 156"
                     stroke="url(#champagneFloorLine)"
@@ -792,73 +792,49 @@ END:VCARD`;
       )}
 
       {/* =========================================
-          MODERN 5-STAR HOTEL NAVY & ICE-PEARL AMBIENT BACKGROUND
-          (Lightweight 60fps GPU-Friendly: Soft Orbs + Silk Sheen + Art-Deco Arch)
+          WARM CREAM, ROYAL MAROON & CHAMPAGNE GOLD BACKGROUND
+          (Lightweight 60fps GPU-Friendly)
           ========================================= */}
       <div className="fixed-bg" aria-hidden="true">
         <span className="bg-aurora bg-aurora-top"></span>
         <span className="bg-aurora bg-aurora-bottom"></span>
-        <span className="bg-glass-sheen"></span>
 
-        {/* Modern Art-Deco Boutique Hotel Arch */}
+        {/* Subtle Art-Deco Champagne Arch */}
         <svg
           className="bg-arch-svg"
           viewBox="0 0 420 900"
           preserveAspectRatio="xMidYMid slice"
           fill="none"
         >
-          {/* Grand Hotel Lobby Arch */}
           <path
             d="M38 280V132C38 66 115 24 210 24C305 24 382 66 382 132V280"
-            stroke="#0f2347"
+            stroke="#7a1c2e"
             strokeWidth="1.05"
             opacity="0.09"
           />
           <path
             d="M68 280V140C68 86 132 50 210 50C288 50 352 86 352 140V280"
-            stroke="#c5a265"
+            stroke="#c9993f"
             strokeWidth="1.1"
-            opacity="0.2"
+            opacity="0.24"
           />
-          {/* Traveling Champagne Light Glint on Outer Arch */}
           <path
             className="bg-arch-glint"
             d="M38 280V132C38 66 115 24 210 24C305 24 382 66 382 132V280"
-            stroke="#c5a265"
+            stroke="#c9993f"
             strokeWidth="1.8"
             strokeLinecap="round"
-            opacity="0.58"
+            opacity="0.56"
           />
-          {/* Subtle Art-Deco Side Framing Lines */}
-          <line
-            x1="20"
-            y1="140"
-            x2="20"
-            y2="820"
-            stroke="#0f2347"
-            strokeWidth="0.7"
-            opacity="0.07"
-          />
-          <line
-            x1="400"
-            y1="140"
-            x2="400"
-            y2="820"
-            stroke="#0f2347"
-            strokeWidth="0.7"
-            opacity="0.07"
-          />
-          {/* Subtle Diamond Centerpiece Watermark */}
           <polygon
             points="210,370 250,410 210,450 170,410"
-            stroke="#c5a265"
+            stroke="#c9993f"
             strokeWidth="0.9"
             opacity="0.18"
           />
-          {/* Lower Boutique Arch */}
           <path
             d="M52 860V690C52 630 122 590 210 590C298 590 368 630 368 690V860"
-            stroke="#0f2347"
+            stroke="#7a1c2e"
             strokeWidth="0.95"
             opacity="0.08"
           />
@@ -1496,41 +1472,41 @@ END:VCARD`;
       </div>
 
       <style jsx global>{`
-        @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+        @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600&family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap");
 
         /* =========================================
            THE PATEL VILLA — DWARKA, GUJARAT
-           5-STAR COASTAL LUXURY NAVY EDITION:
-           LUMINOUS ICE-PEARL (#f2f6fb) + DEEP MIDNIGHT NAVY (#0f2347) + BRUSHED CHAMPAGNE (#c5a265)
+           WARM CREAM (#f8f1ea) + ROYAL MAROON (#7a1c2e) + CHAMPAGNE GOLD (#c9993f)
+           (Distinct Warm Sand-Gold & Burnished Gold Keyword Chips)
            ========================================= */
 
         :root {
-          --brand: #0f2347;
-          --brand-mid: #1a3a73;
-          --brand-dark: #08152e;
-          --brand-light: #edf3fb;
-          --sunset: #c5a265;
-          --sunset-soft: #e3c994;
-          --ink: #0f1d36;
-          --muted: #566885;
-          --border: rgba(15, 35, 71, 0.13);
-          --line: #d4e0f0;
-          --surface: rgba(255, 255, 255, 0.97);
-          --shadow: 0 12px 32px rgba(8, 21, 46, 0.08);
+          --brand: #7a1c2e;
+          --brand-mid: #9b2c3f;
+          --brand-dark: #4a0f1a;
+          --brand-light: #fffbf4;
+          --gold: #c9993f;
+          --gold-soft: #e3bf78;
+          --ink: #3a2a2c;
+          --muted: #6f5f5d;
+          --border: rgba(233, 220, 200, 0.72);
+          --line: rgba(233, 214, 184, 0.9);
+          --surface: #fffdfb;
+          --shadow: 0 12px 30px rgba(122, 28, 46, 0.11);
         }
 
         html,
         body {
           margin: 0 !important;
           padding: 0 !important;
-          background: #f2f6fb !important;
+          background: #f8f1ea !important;
           min-height: 100% !important;
           overflow-x: hidden !important;
           -webkit-font-smoothing: antialiased;
         }
 
         /* =========================================
-           LIGHTWEIGHT 60FPS NAVY & ICE-PEARL BACKGROUND
+           LIGHTWEIGHT 60FPS WARM CREAM & CHAMPAGNE BACKGROUND
            ========================================= */
 
         .fixed-bg {
@@ -1542,9 +1518,10 @@ END:VCARD`;
           overflow: hidden;
 
           background:
-            radial-gradient(ellipse at 12% 8%, rgba(147, 186, 240, 0.28) 0%, transparent 48%),
-            radial-gradient(ellipse at 92% 44%, rgba(230, 202, 150, 0.26) 0%, transparent 46%),
-            linear-gradient(165deg, #f3f7fd 0%, #ffffff 48%, #e8f0fa 100%);
+            radial-gradient(circle at 10% 6%, rgba(201, 153, 63, 0.16) 0%, rgba(201, 153, 63, 0) 40%),
+            radial-gradient(circle at 94% 26%, rgba(122, 28, 46, 0.09) 0%, rgba(122, 28, 46, 0) 46%),
+            radial-gradient(circle at 12% 92%, rgba(201, 153, 63, 0.14) 0%, rgba(201, 153, 63, 0) 50%),
+            linear-gradient(180deg, #f9f2ea 0%, #fbf7f2 45%, #f5ebe1 100%);
 
           z-index: 0;
           pointer-events: none;
@@ -1555,65 +1532,38 @@ END:VCARD`;
           contain: strict;
         }
 
-        .fixed-bg::before {
-          content: "";
-          position: absolute;
-          inset: 0;
-          background-image: radial-gradient(
-            rgba(15, 35, 71, 0.07) 1px,
-            transparent 1px
-          );
-          background-size: 26px 26px;
-        }
-
         .bg-aurora {
           position: absolute;
           border-radius: 50%;
-          opacity: 0.48;
+          opacity: 0.44;
           animation: auroraDrift 11s ease-in-out infinite alternate;
         }
 
         .bg-aurora-top {
-          width: 380px;
-          height: 380px;
-          top: -150px;
+          width: 360px;
+          height: 360px;
+          top: -145px;
           right: -135px;
           background: radial-gradient(
             circle,
-            rgba(230, 202, 150, 0.46) 0%,
-            rgba(230, 202, 150, 0.14) 50%,
+            rgba(201, 153, 63, 0.34) 0%,
+            rgba(201, 153, 63, 0.1) 50%,
             transparent 72%
           );
         }
 
         .bg-aurora-bottom {
-          width: 380px;
-          height: 380px;
+          width: 360px;
+          height: 360px;
           bottom: 4%;
-          left: -175px;
+          left: -170px;
           background: radial-gradient(
             circle,
-            rgba(147, 186, 240, 0.46) 0%,
-            rgba(147, 186, 240, 0.14) 50%,
+            rgba(122, 28, 46, 0.18) 0%,
+            rgba(122, 28, 46, 0.06) 50%,
             transparent 72%
           );
           animation-delay: -4.5s;
-        }
-
-        .bg-glass-sheen {
-          position: absolute;
-          top: -30%;
-          left: -40%;
-          width: 180%;
-          height: 160%;
-          background: linear-gradient(
-            120deg,
-            transparent 36%,
-            rgba(255, 255, 255, 0.78) 48%,
-            rgba(191, 214, 246, 0.22) 52%,
-            transparent 64%
-          );
-          animation: silkSheen 14s ease-in-out infinite alternate;
         }
 
         .bg-arch-svg {
@@ -1632,15 +1582,6 @@ END:VCARD`;
         @keyframes archGlintMove {
           to {
             stroke-dashoffset: -720;
-          }
-        }
-
-        @keyframes silkSheen {
-          0% {
-            transform: translate3d(-10%, -3%, 0) rotate(-2deg);
-          }
-          100% {
-            transform: translate3d(10%, 3%, 0) rotate(2deg);
           }
         }
 
@@ -1665,7 +1606,7 @@ END:VCARD`;
         }
 
         /* =========================================
-           2.1-SECOND MIDNIGHT NAVY BOUTIQUE VILLA INTRO OVERLAY
+           2.1-SECOND ROYAL MAROON & CHAMPAGNE VILLA INTRO OVERLAY
            ========================================= */
 
         .villa-intro-overlay {
@@ -1678,9 +1619,9 @@ END:VCARD`;
           overflow: hidden;
           background: radial-gradient(
             circle at 50% 42%,
-            #142c57 0%,
-            #091833 58%,
-            #040b18 100%
+            #591120 0%,
+            #360812 58%,
+            #1c0308 100%
           );
           opacity: 1;
           transition: opacity 0.4s ease, transform 0.4s ease;
@@ -1691,7 +1632,7 @@ END:VCARD`;
           position: absolute;
           inset: 0;
           background-image: radial-gradient(
-            rgba(227, 201, 148, 0.11) 1px,
+            rgba(227, 191, 120, 0.12) 1px,
             transparent 1px
           );
           background-size: 28px 28px;
@@ -1711,8 +1652,8 @@ END:VCARD`;
           border-radius: 50%;
           background: radial-gradient(
             circle,
-            rgba(227, 194, 132, 0.3) 0%,
-            rgba(37, 99, 235, 0.24) 52%,
+            rgba(201, 153, 63, 0.34) 0%,
+            rgba(155, 44, 63, 0.22) 52%,
             transparent 74%
           );
           transform: scale(0.88);
@@ -1756,13 +1697,13 @@ END:VCARD`;
         .ring-1 {
           width: 86px;
           height: 86px;
-          border: 2px solid rgba(242, 213, 152, 0.82);
+          border: 2px solid rgba(227, 191, 120, 0.84);
         }
 
         .ring-2 {
           width: 66px;
           height: 66px;
-          border: 1.5px solid rgba(147, 197, 253, 0.74);
+          border: 1.5px solid rgba(255, 243, 220, 0.72);
         }
 
         .villa-intro-overlay.glowing .ring-1 {
@@ -1819,12 +1760,12 @@ END:VCARD`;
         }
 
         .villa-intro-brand {
-          font-family: "Outfit", sans-serif;
-          font-size: 24px;
+          font-family: "Playfair Display", Georgia, serif;
+          font-size: 25px;
           font-weight: 800;
-          color: #ffffff;
+          color: #fffdfb;
           margin: 0;
-          letter-spacing: -0.2px;
+          letter-spacing: 0.2px;
           text-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
         }
 
@@ -1835,19 +1776,19 @@ END:VCARD`;
           padding: 6px 14px;
           border-radius: 999px;
           background: rgba(255, 255, 255, 0.08);
-          border: 1px solid rgba(242, 213, 152, 0.44);
+          border: 1px solid rgba(227, 191, 120, 0.46);
           font-size: 9.5px;
           font-weight: 700;
           letter-spacing: 1.3px;
-          color: #f6e0b3;
+          color: #fff0cf;
         }
 
         .villa-pill-dot {
           width: 7px;
           height: 7px;
           border-radius: 50%;
-          background: #e3c284;
-          box-shadow: 0 0 10px #e3c284;
+          background: #c9993f;
+          box-shadow: 0 0 10px #c9993f;
         }
 
         /* =========================================
@@ -1863,7 +1804,7 @@ END:VCARD`;
           background: transparent;
           padding: 10px 16px 24px;
           box-sizing: border-box;
-          font-family: "Plus Jakarta Sans", "Noto Sans Gujarati", -apple-system,
+          font-family: "Nunito", "Noto Sans Gujarati", -apple-system,
             BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
           color: var(--ink);
           display: flex;
@@ -1892,22 +1833,22 @@ END:VCARD`;
 
         .logo-circle-container {
           position: relative;
-          width: 94px;
-          height: 94px;
+          width: 96px;
+          height: 96px;
           border-radius: 50%;
-          background: linear-gradient(145deg, #1d3f7a, #0f2347 55%, #071329);
+          background: linear-gradient(145deg, #9b2c3f, #6a1424);
           overflow: visible;
           display: grid;
           place-items: center;
           margin: 8px 0 18px;
           will-change: transform;
           animation: floatLogo 3.5s ease-in-out infinite;
-          border: 1.5px solid #e6cb96;
+          border: 1.5px solid #e3bf78;
           box-shadow:
             0 0 0 5px #ffffff,
-            0 0 0 6.5px #c5a265,
-            0 12px 28px rgba(8, 21, 46, 0.24),
-            inset 0 2px 4px rgba(255, 255, 255, 0.36);
+            0 0 0 6.5px rgba(201, 153, 63, 0.48),
+            0 12px 26px rgba(122, 28, 46, 0.22),
+            0 3px 9px rgba(122, 28, 46, 0.1);
           transition: transform 0.2s ease;
         }
 
@@ -1915,7 +1856,7 @@ END:VCARD`;
           content: "";
           position: absolute;
           inset: -12px;
-          border: 1px dashed rgba(197, 162, 101, 0.48);
+          border: 1px dashed rgba(201, 153, 63, 0.45);
           border-radius: 50%;
           pointer-events: none;
         }
@@ -1935,11 +1876,11 @@ END:VCARD`;
         }
 
         .logo-monogram {
-          font-family: "Outfit", sans-serif;
-          font-size: 31px;
+          font-family: "Playfair Display", Georgia, serif;
+          font-size: 32px;
           font-weight: 800;
           letter-spacing: 1px;
-          color: #fbf0d9;
+          color: #fff3dc;
         }
 
         @keyframes floatLogo {
@@ -1953,43 +1894,45 @@ END:VCARD`;
         }
 
         .brand-main-title {
-          font-family: "Outfit", sans-serif;
+          font-family: "Playfair Display", Georgia, serif;
           font-size: 25px;
           line-height: 1.15;
           font-weight: 800;
           color: var(--brand-dark);
-          margin: 0 0 3px;
-          letter-spacing: -0.4px;
+          margin: 0 0 4px;
+          letter-spacing: 0.2px;
+          text-shadow: 0 1px 2px rgba(255, 252, 245, 0.6);
         }
 
         .brand-serif-subtitle {
-          font-family: "Plus Jakarta Sans", sans-serif;
-          font-size: 11px;
+          font-family: "Playfair Display", Georgia, serif;
+          font-style: italic;
+          font-size: 12px;
           font-weight: 600;
-          color: #a68142;
-          margin: 0 0 2px;
+          color: var(--gold);
+          margin: 0 0 4px;
         }
 
         .royal-shahi-divider {
           display: flex;
           align-items: center;
           justify-content: center;
-          width: 76%;
-          margin: 0 auto 2px;
+          width: 80%;
+          margin: 2px auto 6px;
           gap: 10px;
         }
 
         .divider-line {
           flex: 1;
           height: 1px;
-          background: linear-gradient(90deg, transparent, #e3c994, transparent);
+          background: linear-gradient(90deg, transparent, #c9993f, transparent);
         }
 
         .divider-crest {
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          color: var(--sunset);
+          color: var(--gold);
           animation: crestPulse 3s ease-in-out infinite;
         }
 
@@ -2008,30 +1951,30 @@ END:VCARD`;
         .stars-cluster {
           display: flex;
           gap: 4px;
-          color: #cfa048;
-          font-size: 13px;
+          color: #c9993f;
+          font-size: 14px;
           line-height: 1;
-          margin: 0 0 2px;
-          filter: drop-shadow(0 2px 3px rgba(197, 162, 101, 0.28));
+          margin: 0 0 3px;
+          text-shadow: 0 1px 2px rgba(201, 153, 63, 0.3);
         }
 
         .chip-hint {
           text-align: center;
-          font-size: 9px;
-          color: var(--muted);
-          margin: 0 0 4px;
+          font-size: 10px;
+          color: #9e8d80;
+          margin: 2px 0 8px;
         }
 
         .experience-tracker-title {
           display: inline-block;
-          font-size: 8px;
-          font-weight: 700;
-          letter-spacing: 1.8px;
-          color: var(--brand);
+          font-size: 8.5px;
+          font-weight: 800;
+          letter-spacing: 2px;
+          color: var(--muted);
           text-transform: uppercase;
-          margin: 0 auto 5px;
+          margin: 0 auto 7px;
           padding: 0 10px 3px;
-          border-bottom: 1px solid rgba(197, 162, 101, 0.46);
+          border-bottom: 1px solid rgba(201, 153, 63, 0.42);
         }
 
         .floating-pills-cloud {
@@ -2039,43 +1982,45 @@ END:VCARD`;
           flex-wrap: wrap;
           justify-content: center;
           align-items: center;
-          gap: 5px 6px;
-          margin: 0 auto 4px;
+          gap: 5.5px 6px;
+          margin: 0 auto 5px;
           padding: 0 2px;
           box-sizing: border-box;
           width: 100%;
         }
 
         /* =========================================
-           FILTER CHIPS (Ice-Pearl & Champagne Gold Active 3D)
+           DISTINCT KEYWORD FILTER CHIPS
+           (Warm Champagne-Sand Default + Rich Burnished Gold Active —
+            Clearly Stands Out from Cream BG & Maroon Buttons)
            ========================================= */
 
         .embossed-pill {
           position: relative;
           overflow: hidden;
           border-radius: 999px;
-          padding: 4px 9.5px;
+          padding: 5px 10.5px;
           font-family: inherit;
-          font-size: 9.8px;
-          font-weight: 500;
-          line-height: 1.2;
+          font-size: 10.5px;
+          font-weight: 700;
+          line-height: 1.25;
 
           background: linear-gradient(
             180deg,
-            #ffffff 0%,
-            #f4f8fd 58%,
-            #e5eef9 100%
+            #fff7e6 0%,
+            #f5e4c2 60%,
+            #ebd2a2 100%
           );
-          color: #0f2347;
-          border: 1px solid #cad9ee;
+          color: #5a380d;
+          border: 1px solid #d9b56c;
 
           cursor: pointer;
 
           box-shadow:
-            0 4px 7px rgba(8, 21, 46, 0.06),
-            0 1.5px 2.5px rgba(8, 21, 46, 0.04),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.99),
-            inset 0 -1.5px 2px rgba(15, 35, 71, 0.09);
+            0 4px 8px rgba(122, 28, 46, 0.08),
+            0 1.5px 3px rgba(153, 108, 28, 0.1),
+            inset 0 1.5px 1.5px rgba(255, 253, 247, 0.96),
+            inset 0 -1.5px 2px rgba(168, 118, 32, 0.16);
 
           transition:
             transform 0.16s ease,
@@ -2083,18 +2028,6 @@ END:VCARD`;
             background 0.18s ease,
             color 0.18s ease,
             border-color 0.18s ease;
-        }
-
-        .embossed-pill:nth-child(3n + 1) {
-          transform: translateY(-1px);
-          padding-left: 11px;
-          padding-right: 11px;
-        }
-
-        .embossed-pill:nth-child(3n + 2) {
-          transform: translateY(1px);
-          padding-left: 8.5px;
-          padding-right: 8.5px;
         }
 
         .embossed-pill::after {
@@ -2107,7 +2040,7 @@ END:VCARD`;
           border-radius: 999px;
           background: linear-gradient(
             180deg,
-            rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.72),
             rgba(255, 255, 255, 0)
           );
           pointer-events: none;
@@ -2115,81 +2048,78 @@ END:VCARD`;
 
         .embossed-pill:hover {
           transform: translateY(-2px);
-          border-color: #9bb8e0;
+          border-color: #c9993f;
           box-shadow:
-            0 6px 10px rgba(8, 21, 46, 0.1),
-            0 2px 3px rgba(8, 21, 46, 0.05),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.98),
-            inset 0 -1.5px 2px rgba(15, 35, 71, 0.11);
+            0 6px 11px rgba(153, 108, 28, 0.18),
+            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.96);
         }
 
         .embossed-pill:active {
           transform: translateY(1.5px) scale(0.97);
           box-shadow:
-            0 1px 3px rgba(8, 21, 46, 0.08),
-            inset 0 2px 4px rgba(8, 21, 46, 0.09);
+            0 1px 3px rgba(122, 28, 46, 0.12),
+            inset 0 2px 4px rgba(153, 108, 28, 0.16);
         }
 
         .embossed-pill.active {
           background: linear-gradient(
             180deg,
-            #fbf4e4 0%,
-            #f3e2bc 55%,
-            #e3c68a 100%
+            #deb054 0%,
+            #c9993f 55%,
+            #a1731e 100%
           );
-          color: #2c1e07;
-          font-weight: 600;
-          border: 1px solid #c5a265;
+          color: #ffffff;
+          text-shadow: 0 1px 2px rgba(92, 58, 8, 0.35);
+          font-weight: 800;
+          border: 1px solid #8c6214;
           box-shadow:
-            0 4px 9px rgba(197, 162, 101, 0.22),
-            0 1.5px 3px rgba(8, 21, 46, 0.07),
-            inset 0 1.5px 1.5px rgba(255, 253, 248, 0.96),
-            inset 0 -2px 2.5px rgba(153, 114, 44, 0.2);
+            0 5px 11px rgba(161, 115, 30, 0.32),
+            0 1.5px 3px rgba(122, 28, 46, 0.12),
+            inset 0 1.5px 1.5px rgba(255, 250, 232, 0.5),
+            inset 0 -2px 2.5px rgba(102, 68, 10, 0.32);
         }
 
         .embossed-pill.active::before {
           content: "✓ ";
-          font-weight: 700;
+          font-weight: 800;
         }
 
         .embossed-pill.active:active {
           transform: translateY(1.5px) scale(0.97);
           box-shadow:
-            0 1px 3px rgba(197, 162, 101, 0.18),
-            inset 0 2px 4px rgba(153, 114, 44, 0.22);
+            0 2px 4px rgba(161, 115, 30, 0.24),
+            inset 0 2px 4px rgba(102, 68, 10, 0.3);
         }
 
         /* =========================================
-           LANGUAGE SELECTOR (3-Tab: ગુજરાતી | ENGLISH | HINGLISH)
+           LANGUAGE SELECTOR (Royal Maroon Active 3D)
            ========================================= */
 
         .capsule-lang-dock {
           display: inline-flex;
-          background: linear-gradient(180deg, #ffffff 0%, #e5eef9 100%);
+          background: linear-gradient(180deg, #ffffff, #f7efe4);
           border-radius: 999px;
-          padding: 3px;
+          padding: 4px;
           gap: 3px;
-          margin: 0 auto 7px;
-          border: 1px solid #cad9ee;
+          margin: 0 auto 12px;
+          border: 1px solid rgba(220, 200, 170, 0.78);
           box-shadow:
-            0 5px 12px rgba(8, 21, 46, 0.07),
-            0 1.5px 3px rgba(8, 21, 46, 0.04),
-            inset 0 1.5px 2px rgba(255, 255, 255, 0.96),
-            inset 0 -1px 2px rgba(8, 21, 46, 0.06);
+            0 5px 12px rgba(122, 28, 46, 0.09),
+            inset 0 1px 2px rgba(255, 255, 255, 0.95);
         }
 
         .capsule-lang-btn {
           position: relative;
           overflow: hidden;
-          padding: 5.5px 13px;
+          padding: 6px 14px;
           border-radius: 999px;
           border: 1px solid transparent;
           background: transparent;
           font-family: inherit;
-          font-size: 9.8px;
-          font-weight: 600;
-          letter-spacing: 0.4px;
-          color: var(--muted);
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: 0.6px;
+          color: #8a7a76;
           cursor: pointer;
 
           transition:
@@ -2200,19 +2130,13 @@ END:VCARD`;
         }
 
         .capsule-lang-btn.active {
-          background: linear-gradient(
-            180deg,
-            #1d3f7a 0%,
-            #0f2347 52%,
-            #08152e 100%
-          );
+          background: linear-gradient(180deg, #9b2c3f, #6a1424);
           color: #ffffff;
-          border-color: #061024;
+          border-color: #55101d;
           box-shadow:
-            0 4px 10px rgba(15, 35, 71, 0.3),
-            0 1.5px 3px rgba(8, 21, 46, 0.16),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.34),
-            inset 0 -2px 2.5px rgba(3, 9, 20, 0.38);
+            0 4px 8px rgba(122, 28, 46, 0.28),
+            inset 0 1px 1px rgba(255, 255, 255, 0.28),
+            inset 0 -2px 2px rgba(50, 8, 18, 0.26);
         }
 
         .capsule-lang-btn.active::after {
@@ -2225,7 +2149,7 @@ END:VCARD`;
           border-radius: 999px;
           background: linear-gradient(
             180deg,
-            rgba(255, 255, 255, 0.28),
+            rgba(255, 255, 255, 0.24),
             rgba(255, 255, 255, 0)
           );
           pointer-events: none;
@@ -2236,7 +2160,7 @@ END:VCARD`;
         }
 
         /* =========================================
-           SECTION BOXES (Crisp Ice-Pearl Luxury Cards — Zero Blur Lag)
+           SECTION BOXES (Warm Cream #fffdfb Cards + Maroon|Gold Top Stripe)
            ========================================= */
 
         .signature-review-box,
@@ -2246,7 +2170,7 @@ END:VCARD`;
           position: relative;
           background: var(--surface);
           border: 1px solid var(--border);
-          box-shadow: var(--shadow), inset 0 1px 0 #ffffff;
+          box-shadow: var(--shadow), inset 0 1px 1px rgba(255, 255, 255, 0.9);
           animation: cardAppear 0.6s ease both;
         }
 
@@ -2257,16 +2181,15 @@ END:VCARD`;
           content: "";
           position: absolute;
           top: 0;
-          left: 18%;
-          width: 64%;
-          height: 2px;
+          left: 0;
+          width: 100%;
+          height: 4px;
           background: linear-gradient(
             90deg,
-            transparent,
-            #c5a265,
-            #f3e0b8,
-            #c5a265,
-            transparent
+            #7a1c2e 0%,
+            #7a1c2e 50%,
+            #c9993f 50%,
+            #c9993f 100%
           );
         }
 
@@ -2276,8 +2199,8 @@ END:VCARD`;
 
         .signature-review-box {
           width: 100%;
-          border-radius: 23px;
-          padding: 15px 16px;
+          border-radius: 24px;
+          padding: 18px;
           box-sizing: border-box;
           margin-bottom: 16px;
           text-align: left;
@@ -2289,17 +2212,18 @@ END:VCARD`;
           display: flex;
           justify-content: space-between;
           align-items: center;
-          margin-bottom: 8px;
+          margin-top: 2px;
+          margin-bottom: 10px;
         }
 
         .label-badge {
           display: inline-flex;
           align-items: center;
-          gap: 7px;
-          font-size: 10px;
-          font-weight: 700;
-          letter-spacing: 1px;
-          color: var(--brand-dark);
+          gap: 6px;
+          font-size: 9px;
+          font-weight: 800;
+          letter-spacing: 1.6px;
+          color: #7c6a66;
           text-transform: uppercase;
         }
 
@@ -2307,8 +2231,8 @@ END:VCARD`;
           width: 6px;
           height: 6px;
           border-radius: 50%;
-          background: var(--sunset);
-          box-shadow: 0 0 0 3px #f6ecd7;
+          background: var(--gold);
+          box-shadow: 0 0 0 3px #f9efe0;
         }
 
         .top-rewrite-btn {
@@ -2317,29 +2241,23 @@ END:VCARD`;
           display: inline-flex;
           align-items: center;
 
-          padding: 6px 12px;
+          padding: 6px 13px;
           border-radius: 999px;
 
-          background: linear-gradient(
-            180deg,
-            #ffffff 0%,
-            #eff5fc 58%,
-            #dfeaf8 100%
-          );
-          border: 1px solid #c0d3ed;
+          background: linear-gradient(180deg, #fffbf4 0%, #f6ead8 100%);
+          border: 1px solid rgba(233, 214, 184, 0.95);
           color: var(--brand);
 
           font-family: inherit;
           font-size: 10.5px;
-          font-weight: 600;
+          font-weight: 700;
 
           cursor: pointer;
 
           box-shadow:
-            0 4px 8px rgba(8, 21, 46, 0.08),
-            0 1px 2px rgba(8, 21, 46, 0.04),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.98),
-            inset 0 -1.5px 2px rgba(15, 35, 71, 0.11);
+            0 3px 7px rgba(122, 28, 46, 0.1),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95),
+            inset 0 -1px 2px rgba(201, 153, 63, 0.12);
 
           transition:
             transform 0.16s ease,
@@ -2356,7 +2274,7 @@ END:VCARD`;
           border-radius: 999px;
           background: linear-gradient(
             180deg,
-            rgba(255, 255, 255, 0.84),
+            rgba(255, 255, 255, 0.8),
             rgba(255, 255, 255, 0)
           );
           pointer-events: none;
@@ -2365,16 +2283,15 @@ END:VCARD`;
         .top-rewrite-btn:hover:not(:disabled) {
           transform: translateY(-2px);
           box-shadow:
-            0 6px 11px rgba(8, 21, 46, 0.12),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.98),
-            inset 0 -1.5px 2px rgba(15, 35, 71, 0.13);
+            0 5px 10px rgba(122, 28, 46, 0.14),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
         }
 
         .top-rewrite-btn:active:not(:disabled) {
           transform: translateY(1.5px) scale(0.97);
           box-shadow:
-            0 1px 3px rgba(8, 21, 46, 0.11),
-            inset 0 2px 3px rgba(15, 35, 71, 0.15);
+            0 1px 2px rgba(122, 28, 46, 0.12),
+            inset 0 2px 3px rgba(201, 153, 63, 0.16);
         }
 
         .top-rewrite-btn:disabled {
@@ -2383,13 +2300,13 @@ END:VCARD`;
         }
 
         .review-display-zone {
-          min-height: 118px;
+          min-height: 124px;
           display: flex;
           align-items: center;
           justify-content: center;
           padding: 11px 14px;
-          background: #f9fbff;
-          border: 1px solid #d6e2f2;
+          background: #fffaf4;
+          border: 1px solid rgba(233, 214, 184, 0.85);
           border-radius: 14px;
         }
 
@@ -2418,9 +2335,9 @@ END:VCARD`;
           border-radius: 999px;
           background: linear-gradient(
             90deg,
-            rgba(15, 35, 71, 0.08) 0%,
-            rgba(197, 162, 101, 0.36) 48%,
-            rgba(15, 35, 71, 0.08) 100%
+            rgba(122, 28, 46, 0.08) 0%,
+            rgba(201, 153, 63, 0.36) 48%,
+            rgba(122, 28, 46, 0.08) 100%
           );
           background-size: 220% 100%;
           animation: aiLineSweep 1.5s ease-in-out infinite;
@@ -2444,7 +2361,7 @@ END:VCARD`;
           top: -6px;
           left: 0;
           color: var(--brand);
-          filter: drop-shadow(0 3px 6px rgba(15, 35, 71, 0.25));
+          filter: drop-shadow(0 3px 6px rgba(122, 28, 46, 0.25));
           animation: aiNibWrite 2.2s ease-in-out infinite;
           pointer-events: none;
         }
@@ -2456,19 +2373,19 @@ END:VCARD`;
           padding: 5px 12px;
           border-radius: 999px;
           background: var(--brand-light);
-          border: 1px solid var(--border);
+          border: 1px solid var(--line);
         }
 
         .ai-spark-pulse {
           display: inline-flex;
-          color: var(--sunset);
+          color: var(--gold);
           animation: aiSparkSpin 1.8s ease-in-out infinite;
         }
 
         .ai-status-text {
-          font-family: "Plus Jakarta Sans", sans-serif;
+          font-family: "Nunito", sans-serif;
           font-size: 11px;
-          font-weight: 500;
+          font-weight: 700;
           color: var(--brand);
           letter-spacing: 0.2px;
         }
@@ -2484,7 +2401,7 @@ END:VCARD`;
           width: 4px;
           height: 4px;
           border-radius: 50%;
-          background: var(--sunset);
+          background: var(--gold);
           animation: aiDotBounce 1.1s ease-in-out infinite;
         }
 
@@ -2561,27 +2478,26 @@ END:VCARD`;
         }
 
         .review-body-text {
-          font-family: "Noto Sans Gujarati", Georgia, "Times New Roman", serif;
+          font-family: "Noto Sans Gujarati", "Nunito", sans-serif;
           font-size: 14.5px;
-          font-weight: 400;
+          font-weight: 500;
           line-height: 1.7;
-          color: var(--ink);
+          color: #2f2326;
           margin: 0;
           width: 100%;
           white-space: pre-wrap;
         }
 
         .review-placeholder {
-          font-family: Georgia, "Times New Roman", serif;
-          font-size: 13.5px;
+          font-size: 13px;
           font-style: italic;
-          color: #7c8da8;
+          color: #b4a49a;
           margin: 0;
         }
 
         .review-error {
           font-size: 12px;
-          color: #b91c1c;
+          color: #b3261e;
           margin: 0;
         }
 
@@ -2607,13 +2523,13 @@ END:VCARD`;
 
         .card-ornament-center {
           text-align: center;
-          color: var(--sunset-soft);
+          color: var(--gold);
           font-size: 7px;
-          margin: 6px 0 8px;
+          margin: 6px 0 10px;
         }
 
         /* =========================================
-           MAIN COPY BUTTON (Deep Midnight Navy Glossy 3D)
+           MAIN COPY BUTTON (Royal Maroon 3D Pill)
            ========================================= */
 
         .full-luxury-copy-btn {
@@ -2622,29 +2538,28 @@ END:VCARD`;
 
           width: 100%;
           min-height: 50px;
-          border-radius: 15px;
+          border-radius: 999px;
 
           background: linear-gradient(
             180deg,
-            #1d3f7a 0%,
-            #0f2347 52%,
-            #08152e 100%
+            #8f2538 0%,
+            #7a1c2e 45%,
+            #5a1020 100%
           );
-          border: 1px solid #061024;
+          border: 1px solid #55101d;
           color: #ffffff;
-          text-shadow: 0 1px 2px rgba(3, 9, 20, 0.45);
 
           font-family: inherit;
-          font-size: 13px;
-          font-weight: 700;
-          letter-spacing: 0.25px;
+          font-size: 12.5px;
+          font-weight: 800;
+          letter-spacing: 0.3px;
           cursor: pointer;
 
           box-shadow:
-            0 9px 18px rgba(15, 35, 71, 0.3),
-            0 3px 6px rgba(8, 21, 46, 0.16),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.36),
-            inset 0 -2.5px 4px rgba(3, 9, 20, 0.38);
+            0 8px 15px rgba(122, 28, 46, 0.3),
+            0 3px 6px rgba(122, 28, 46, 0.2),
+            inset 0 1px 1px rgba(255, 255, 255, 0.28),
+            inset 0 -2px 3px rgba(40, 6, 14, 0.3);
 
           transition:
             transform 0.16s ease,
@@ -2657,13 +2572,13 @@ END:VCARD`;
           content: "";
           position: absolute;
           top: 1px;
-          left: 10px;
-          right: 10px;
-          height: 45%;
-          border-radius: 14px 14px 40% 40%;
+          left: 12px;
+          right: 12px;
+          height: 44%;
+          border-radius: 999px;
           background: linear-gradient(
             180deg,
-            rgba(255, 255, 255, 0.28),
+            rgba(255, 255, 255, 0.24),
             rgba(255, 255, 255, 0)
           );
           pointer-events: none;
@@ -2675,15 +2590,15 @@ END:VCARD`;
           top: 0;
           bottom: 0;
           left: 0;
-          width: 44%;
+          width: 40%;
           background: linear-gradient(
             90deg,
             transparent,
-            rgba(255, 245, 224, 0.3),
+            rgba(255, 255, 255, 0.26),
             transparent
           );
           will-change: transform;
-          animation: btnShine 3.6s infinite;
+          animation: btnShine 4.2s infinite;
         }
 
         @keyframes btnShine {
@@ -2699,31 +2614,25 @@ END:VCARD`;
         .full-luxury-copy-btn:hover:not(:disabled) {
           transform: translateY(-2px);
           box-shadow:
-            0 12px 22px rgba(15, 35, 71, 0.36),
-            0 4px 8px rgba(8, 21, 46, 0.18),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.42),
-            inset 0 -2.5px 4px rgba(3, 9, 20, 0.38);
+            0 11px 19px rgba(122, 28, 46, 0.34),
+            0 4px 8px rgba(122, 28, 46, 0.2),
+            inset 0 1px 1px rgba(255, 255, 255, 0.32);
         }
 
         .full-luxury-copy-btn:active:not(:disabled) {
           transform: translateY(2px) scale(0.99);
           box-shadow:
-            0 2px 5px rgba(15, 35, 71, 0.26),
-            inset 0 3px 6px rgba(3, 9, 20, 0.34);
+            0 2px 4px rgba(122, 28, 46, 0.24),
+            inset 0 3px 5px rgba(40, 6, 14, 0.34);
         }
 
         .full-luxury-copy-btn.copied {
-          background: linear-gradient(
-            180deg,
-            #d9b474 0%,
-            #c5a265 52%,
-            #9c7a3e 100%
-          );
-          border-color: #8a6a33;
+          background: linear-gradient(180deg, #c9993f, #a9791f);
+          border-color: #8f6414;
         }
 
         .full-luxury-copy-btn:disabled {
-          opacity: 0.5;
+          opacity: 0.55;
           cursor: not-allowed;
           box-shadow: none;
         }
@@ -2734,20 +2643,21 @@ END:VCARD`;
 
         .card-disclaimer-note {
           font-size: 9.5px;
-          color: var(--muted);
+          color: #a39384;
           line-height: 1.5;
           text-align: center;
-          margin: 7px 0 0;
+          margin: 8px 0 0;
+          font-style: italic;
         }
 
         /* =========================================
-           QUICK ACTIONS CARD (SCULPTED 3D ICE-PEARL & NAVY BUTTONS)
+           QUICK ACTIONS CARD (Warm Cream Discs + Royal Maroon Hover)
            ========================================= */
 
         .quick-actions-card {
           width: 100%;
-          border-radius: 23px;
-          padding: 18px 10px;
+          border-radius: 22px;
+          padding: 20px 10px 18px;
           box-sizing: border-box;
           margin-bottom: 16px;
           overflow: hidden;
@@ -2786,7 +2696,7 @@ END:VCARD`;
           gap: 7px;
 
           text-decoration: none !important;
-          color: #0f2347;
+          color: var(--muted);
 
           background: transparent;
           border: none;
@@ -2809,7 +2719,7 @@ END:VCARD`;
         }
 
         .soft-circle-action:focus-visible {
-          outline: 3px solid #e3c994;
+          outline: 2px solid #c9993f;
           outline-offset: 3px;
           border-radius: 14px;
         }
@@ -2818,28 +2728,23 @@ END:VCARD`;
           position: relative;
           overflow: hidden;
 
-          width: 52px;
-          height: 52px;
+          width: 54px;
+          height: 54px;
           border-radius: 50%;
 
-          background: linear-gradient(
-            145deg,
-            #ffffff 0%,
-            #eff5fc 52%,
-            #dce8f7 100%
-          );
-          color: #0f2347;
+          background: linear-gradient(180deg, #ffffff 0%, #f8eee0 100%);
+          color: #7a1c2e;
 
           display: grid;
           place-items: center;
 
-          border: 1px solid #c2d4ed;
+          border: 1px solid rgba(233, 214, 184, 0.85);
 
           box-shadow:
-            0 8px 15px rgba(8, 21, 46, 0.13),
-            0 2.5px 5px rgba(8, 21, 46, 0.08),
-            inset 0 2px 3px rgba(255, 255, 255, 0.99),
-            inset 0 -3px 4px rgba(15, 35, 71, 0.16);
+            0 8px 14px rgba(122, 28, 46, 0.12),
+            0 2px 4px rgba(122, 28, 46, 0.07),
+            inset 0 2px 3px rgba(255, 255, 255, 0.95),
+            inset 0 -2px 3px rgba(201, 153, 63, 0.12);
 
           transition:
             transform 0.16s ease,
@@ -2859,73 +2764,55 @@ END:VCARD`;
           border-radius: 50%;
           background: linear-gradient(
             180deg,
-            rgba(255, 255, 255, 0.95),
+            rgba(255, 255, 255, 0.92),
             rgba(255, 255, 255, 0)
           );
-          pointer-events: none;
-        }
-
-        .icon-disc::after {
-          content: "";
-          position: absolute;
-          inset: 3px;
-          border-radius: 50%;
-          border: 1px solid rgba(255, 255, 255, 0.74);
           pointer-events: none;
         }
 
         .icon-disc svg {
           position: relative;
           z-index: 1;
-          width: 22px;
-          height: 22px;
+          width: 21px;
+          height: 21px;
           stroke: currentColor;
-          stroke-width: 1.85;
-          filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.85));
-          transition: transform 0.18s ease, filter 0.18s ease;
+          stroke-width: 1.8;
+          transition: transform 0.18s ease;
         }
 
         .soft-circle-action:hover .icon-disc {
           transform: translateY(-2px);
-          background: linear-gradient(
-            145deg,
-            #1d3f7a 0%,
-            #0f2347 55%,
-            #08152e 100%
-          );
-          border-color: #061024;
-          color: #fbf0d9;
+          background: linear-gradient(180deg, #9b2c3f, #6a1424);
+          border-color: #55101d;
+          color: #ffffff;
           box-shadow:
-            0 11px 20px rgba(15, 35, 71, 0.28),
-            0 4px 7px rgba(8, 21, 46, 0.14),
-            inset 0 2px 3px rgba(255, 255, 255, 0.36),
-            inset 0 -3px 4px rgba(3, 9, 20, 0.38);
+            0 10px 18px rgba(122, 28, 46, 0.3),
+            inset 0 1px 2px rgba(255, 255, 255, 0.26);
         }
 
         .soft-circle-action:hover .icon-disc::before {
           background: linear-gradient(
             180deg,
-            rgba(255, 255, 255, 0.26),
+            rgba(255, 255, 255, 0.24),
             rgba(255, 255, 255, 0)
           );
         }
 
         .soft-circle-action:hover .icon-disc svg {
           transform: scale(1.06);
-          filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.28));
         }
 
         .soft-circle-action:active .icon-disc {
-          transform: translateY(2.5px) scale(0.96);
+          transform: translateY(2px) scale(0.96);
           box-shadow:
-            0 2px 4px rgba(8, 21, 46, 0.16),
-            inset 0 3px 6px rgba(8, 21, 46, 0.22);
+            0 2px 4px rgba(122, 28, 46, 0.2),
+            inset 0 3px 5px rgba(40, 6, 14, 0.28);
         }
 
         .icon-tag {
           font-size: 9.5px;
-          font-weight: 500;
-          color: #0f2347;
+          font-weight: 700;
+          color: var(--muted);
           line-height: 1.3;
           white-space: nowrap;
         }
@@ -2937,9 +2824,9 @@ END:VCARD`;
         .cafe-gallery-section {
           width: 100%;
           box-sizing: border-box;
-          padding: 18px 14px 14px;
+          padding: 20px 13px 14px;
           margin: 0 0 16px;
-          border-radius: 23px;
+          border-radius: 22px;
           overflow: hidden;
         }
 
@@ -2950,8 +2837,8 @@ END:VCARD`;
 
         .gallery-eyebrow {
           display: inline-block;
-          color: var(--sunset);
-          font-size: 9px;
+          color: #b08428;
+          font-size: 8.5px;
           font-weight: 800;
           letter-spacing: 2px;
           text-transform: uppercase;
@@ -2959,18 +2846,20 @@ END:VCARD`;
         }
 
         .gallery-title {
-          font-family: "Outfit", sans-serif;
-          color: var(--brand-dark);
+          font-family: "Playfair Display", Georgia, serif;
+          color: #5a1020;
           font-size: 21px;
-          font-weight: 700;
+          font-weight: 800;
           line-height: 1.2;
           margin: 0 0 5px;
         }
 
         .gallery-subtitle {
-          color: var(--muted);
+          color: #8a7a76;
+          font-family: "Playfair Display", Georgia, serif;
+          font-style: italic;
           font-size: 11px;
-          line-height: 1.5;
+          line-height: 1.45;
           margin: 0;
         }
 
@@ -2978,8 +2867,8 @@ END:VCARD`;
           position: relative;
           width: 100%;
           overflow: hidden;
-          border-radius: 16px;
-          background: #edf3fb;
+          border-radius: 17px;
+          background: #f6ecde;
 
           touch-action: pan-y;
           user-select: none;
@@ -3010,11 +2899,11 @@ END:VCARD`;
           max-height: 290px;
 
           overflow: hidden;
-          border-radius: 16px;
+          border-radius: 17px;
 
-          background: linear-gradient(145deg, #f0f5fc, #ffffff);
+          background: linear-gradient(145deg, #fcf6ec 0%, #f1e4d0 100%);
 
-          border: 1px solid var(--border);
+          border: 1px solid rgba(233, 214, 184, 0.9);
         }
 
         .gallery-real-img {
@@ -3032,6 +2921,15 @@ END:VCARD`;
         .gallery-placeholder-frame {
           display: grid;
           place-items: center;
+          background:
+            repeating-linear-gradient(
+              135deg,
+              rgba(201, 153, 63, 0.09) 0px,
+              rgba(201, 153, 63, 0.09) 10px,
+              rgba(201, 153, 63, 0) 10px,
+              rgba(201, 153, 63, 0) 20px
+            ),
+            linear-gradient(145deg, #fcf6ec 0%, #f1e4d0 100%);
         }
 
         .gallery-placeholder-inner {
@@ -3045,7 +2943,7 @@ END:VCARD`;
           justify-content: center;
           gap: 7px;
 
-          border: 2px dashed #b9cde8;
+          border: 2px dashed rgba(201, 153, 63, 0.7);
           border-radius: 13px;
           padding: 12px;
           text-align: center;
@@ -3059,10 +2957,12 @@ END:VCARD`;
           place-items: center;
 
           color: var(--brand);
-          background: #ffffff;
-          border: 1px solid #d4e0f0;
+          background: linear-gradient(180deg, #ffffff, #f8eee0);
+          border: 1px solid rgba(233, 214, 184, 0.9);
 
-          box-shadow: 0 6px 11px rgba(8, 21, 46, 0.08);
+          box-shadow:
+            0 6px 11px rgba(122, 28, 46, 0.12),
+            inset 0 2px 3px rgba(255, 255, 255, 0.95);
 
           animation: placeholderPulse 2.4s ease-in-out infinite;
         }
@@ -3078,16 +2978,16 @@ END:VCARD`;
         }
 
         .gallery-placeholder-title {
-          font-family: "Outfit", sans-serif;
+          font-family: "Playfair Display", Georgia, serif;
           font-size: 15px;
           font-weight: 700;
-          color: var(--brand-dark);
+          color: #5a1020;
           margin: 0;
         }
 
         .gallery-placeholder-hint {
           font-size: 10px;
-          color: #6b7d99;
+          color: #9a8a82;
           margin: 0;
           line-height: 1.45;
         }
@@ -3105,21 +3005,20 @@ END:VCARD`;
           display: grid;
           place-items: center;
 
-          background: linear-gradient(180deg, #ffffff 0%, #edf3fb 100%);
-          color: var(--brand-dark);
-          border: 1px solid rgba(255, 255, 255, 0.94);
+          background: rgba(255, 253, 251, 0.94);
+          color: var(--brand);
+          border: 1px solid rgba(233, 214, 184, 0.9);
 
           box-shadow:
-            0 5px 12px rgba(8, 21, 46, 0.14),
-            inset 0 1.5px 2px rgba(255, 255, 255, 0.98),
-            inset 0 -1.5px 2px rgba(8, 21, 46, 0.08);
+            0 3px 9px rgba(74, 15, 26, 0.18),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
 
           cursor: pointer;
 
           transition:
             background 0.18s ease,
-            transform 0.18s ease,
-            box-shadow 0.18s ease;
+            color 0.18s ease,
+            transform 0.18s ease;
 
           -webkit-tap-highlight-color: transparent;
         }
@@ -3133,10 +3032,8 @@ END:VCARD`;
         }
 
         .gallery-arrow:hover {
-          background: #ffffff;
-          box-shadow:
-            0 7px 15px rgba(8, 21, 46, 0.18),
-            inset 0 1.5px 2px rgba(255, 255, 255, 1);
+          background: var(--brand);
+          color: #ffffff;
         }
 
         .gallery-arrow:active {
@@ -3164,15 +3061,15 @@ END:VCARD`;
           appearance: none;
           -webkit-appearance: none;
 
-          width: 7px;
-          height: 7px;
-          min-width: 7px;
+          width: 6px;
+          height: 6px;
+          min-width: 6px;
 
           padding: 0;
           border: 0;
-          border-radius: 20px;
+          border-radius: 999px;
 
-          background: #cad9ee;
+          background: rgba(201, 153, 63, 0.35);
           cursor: pointer;
 
           transition:
@@ -3181,19 +3078,19 @@ END:VCARD`;
         }
 
         .gallery-dot.active {
-          width: 22px;
+          width: 20px;
           background: var(--brand);
         }
 
         .gallery-counter {
-          color: var(--muted);
-          font-size: 10px;
-          font-weight: 700;
+          color: #8a7a76;
+          font-size: 9.5px;
+          font-weight: 800;
           font-variant-numeric: tabular-nums;
         }
 
         .gallery-counter-divider {
-          color: #a9bedb;
+          color: #c9993f;
           padding: 0 2px;
         }
 
@@ -3203,10 +3100,10 @@ END:VCARD`;
 
         .embedded-map-card {
           width: 100%;
-          border-radius: 23px;
-          padding: 16px;
+          border-radius: 22px;
+          padding: 18px 16px 14px;
           box-sizing: border-box;
-          margin-bottom: 14px;
+          margin-bottom: 12px;
           text-align: left;
           overflow: hidden;
         }
@@ -3221,19 +3118,19 @@ END:VCARD`;
           justify-content: center;
           gap: 6px;
 
-          font-family: "Outfit", sans-serif;
-          font-size: 12.5px;
-          font-weight: 700;
-          color: var(--brand-dark);
+          font-size: 11.5px;
+          font-weight: 800;
+          letter-spacing: 0.8px;
+          color: var(--brand);
 
-          margin-bottom: 10px;
+          margin-bottom: 8px;
         }
 
         .map-iframe-container {
           width: 100%;
           border-radius: 14px;
           overflow: hidden;
-          border: 1px solid var(--border);
+          border: 1px solid rgba(233, 214, 184, 0.9);
           margin-bottom: 10px;
         }
 
@@ -3241,20 +3138,18 @@ END:VCARD`;
           position: relative;
           overflow: hidden;
           font-size: 11px;
-          font-weight: 700;
+          font-weight: 800;
           color: var(--brand);
-          background: linear-gradient(180deg, #ffffff 0%, #edf3fb 100%);
-          border: 1px solid #c0d3ed;
+          background: linear-gradient(180deg, #fffbf4 0%, #f6ead8 100%);
+          border: 1px solid rgba(233, 214, 184, 0.95);
           border-radius: 12px;
           padding: 11px;
           text-decoration: none;
           display: block;
           text-align: center;
           box-shadow:
-            0 5px 10px rgba(8, 21, 46, 0.08),
-            0 1.5px 3px rgba(8, 21, 46, 0.05),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.98),
-            inset 0 -1.5px 2px rgba(15, 35, 71, 0.11);
+            0 4px 9px rgba(122, 28, 46, 0.08),
+            inset 0 1px 1px rgba(255, 255, 255, 0.96);
           transition:
             transform 0.16s ease,
             box-shadow 0.16s ease;
@@ -3263,29 +3158,27 @@ END:VCARD`;
         .map-directions-link:hover {
           transform: translateY(-1.5px);
           box-shadow:
-            0 7px 14px rgba(8, 21, 46, 0.12),
-            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.98);
+            0 6px 12px rgba(122, 28, 46, 0.12),
+            inset 0 1px 1px rgba(255, 255, 255, 0.98);
         }
 
         .map-directions-link:active {
           transform: translateY(1.5px);
-          box-shadow:
-            0 2px 4px rgba(8, 21, 46, 0.1),
-            inset 0 2px 4px rgba(15, 35, 71, 0.13);
         }
 
         .address-highlight-box {
-          background: #edf3fb;
-          border-radius: 13px;
-          padding: 12px;
-          margin-bottom: 10px;
+          background: #f8eddc;
+          border-radius: 12px;
+          padding: 11px 12px;
+          border: 1px solid rgba(233, 214, 184, 0.9);
+          margin-bottom: 8px;
         }
 
         .agency-clean-address {
           font-size: 11px;
-          color: var(--ink);
+          color: #5c4a47;
           margin: 0;
-          line-height: 1.6;
+          line-height: 1.55;
           text-align: center;
         }
 
@@ -3307,24 +3200,25 @@ END:VCARD`;
           flex-wrap: wrap;
           gap: 4px;
 
-          padding: 6px 12px;
+          padding: 5px 12px;
 
-          border: 1px solid var(--border);
+          border: 1px solid rgba(233, 214, 184, 0.9);
           border-radius: 999px;
-          background: rgba(255, 255, 255, 0.92);
+          background: #fffdfb;
 
-          font-size: 9px;
-          color: var(--muted);
+          font-size: 8.5px;
+          letter-spacing: 0.3px;
+          color: #a39384;
           line-height: 1.4;
         }
 
         .mini-footer-pill strong {
-          color: var(--brand-dark);
+          color: var(--brand);
           font-weight: 800;
         }
 
         .mini-footer-dot {
-          color: var(--sunset);
+          color: var(--gold);
         }
 
         .mini-footer-pill a {
@@ -3343,7 +3237,7 @@ END:VCARD`;
           }
 
           .cafe-gallery-section {
-            padding: 14px 10px 12px;
+            padding: 16px 10px 12px;
           }
 
           .gallery-title {
@@ -3381,7 +3275,7 @@ END:VCARD`;
 
         button:focus-visible,
         a:focus-visible {
-          outline: 3px solid #e3c994;
+          outline: 2px solid #c9993f;
           outline-offset: 3px;
         }
 
