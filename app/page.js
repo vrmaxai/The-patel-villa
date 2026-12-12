@@ -12,6 +12,7 @@ const GALLERY_MAX = 16;
 const GALLERY_FOLDER = ""; // Empty means root of public folder
 const GALLERY_EXT = "webp";
 const PLACEHOLDER_COUNT = 5;
+const BG_IMAGE_URL = "/bg.png"; // /public/bg.png dalte hi automatic fixed background lag jayega
 
 const GALLERY_CANDIDATES = Array.from(
   { length: GALLERY_MAX },
@@ -285,6 +286,7 @@ export default function ThePatelVillaReviewPage() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [logoFailed, setLogoFailed] = useState(false);
+  const [bgImageSrc, setBgImageSrc] = useState("");
 
   // Gallery state
   const [galleryIndex, setGalleryIndex] = useState(0);
@@ -363,6 +365,58 @@ export default function ThePatelVillaReviewPage() {
 
     return () => {
       cancelled = true;
+    };
+  }, [mounted]);
+
+  // Auto-detect /public/bg.png background image
+  useEffect(() => {
+    if (!mounted) return;
+
+    let cancelled = false;
+
+    probeImage(BG_IMAGE_URL).then((src) => {
+      if (!cancelled && src) {
+        setBgImageSrc(src);
+      }
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [mounted]);
+
+  // Stable viewport height lock so fixed background image never jumps on mobile scroll
+  useEffect(() => {
+    if (!mounted) return;
+
+    const root = document.documentElement;
+    let lastWidth = window.innerWidth;
+    let stableHeight = window.innerHeight;
+
+    const apply = () => root.style.setProperty("--bg-h", `${stableHeight}px`);
+    apply();
+
+    const onResize = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+
+      if (w !== lastWidth) {
+        lastWidth = w;
+        stableHeight = h;
+      } else if (h > stableHeight) {
+        stableHeight = h;
+      }
+
+      apply();
+    };
+
+    window.addEventListener("resize", onResize, { passive: true });
+    window.addEventListener("orientationchange", onResize);
+
+    return () => {
+      window.removeEventListener("resize", onResize);
+      window.removeEventListener("orientationchange", onResize);
+      root.style.removeProperty("--bg-h");
     };
   }, [mounted]);
 
@@ -793,52 +847,67 @@ END:VCARD`;
 
       {/* =========================================
           WARM CREAM, ROYAL MAROON & CHAMPAGNE GOLD BACKGROUND
-          (Lightweight 60fps GPU-Friendly)
+          (Auto-loads fixed /public/bg.png if present; otherwise soft cream gradient)
           ========================================= */}
       <div className="fixed-bg" aria-hidden="true">
-        <span className="bg-aurora bg-aurora-top"></span>
-        <span className="bg-aurora bg-aurora-bottom"></span>
+        {bgImageSrc ? (
+          <>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={bgImageSrc}
+              alt=""
+              className="fixed-bg-img"
+              draggable={false}
+            />
+            <span className="fixed-bg-scrim"></span>
+          </>
+        ) : (
+          <>
+            <span className="bg-aurora bg-aurora-top"></span>
+            <span className="bg-aurora bg-aurora-bottom"></span>
 
-        {/* Subtle Art-Deco Champagne Arch */}
-        <svg
-          className="bg-arch-svg"
-          viewBox="0 0 420 900"
-          preserveAspectRatio="xMidYMid slice"
-          fill="none"
-        >
-          <path
-            d="M38 280V132C38 66 115 24 210 24C305 24 382 66 382 132V280"
-            stroke="#7a1c2e"
-            strokeWidth="1.05"
-            opacity="0.09"
-          />
-          <path
-            d="M68 280V140C68 86 132 50 210 50C288 50 352 86 352 140V280"
-            stroke="#c9993f"
-            strokeWidth="1.1"
-            opacity="0.24"
-          />
-          <path
-            className="bg-arch-glint"
-            d="M38 280V132C38 66 115 24 210 24C305 24 382 66 382 132V280"
-            stroke="#c9993f"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-            opacity="0.56"
-          />
-          <polygon
-            points="210,370 250,410 210,450 170,410"
-            stroke="#c9993f"
-            strokeWidth="0.9"
-            opacity="0.18"
-          />
-          <path
-            d="M52 860V690C52 630 122 590 210 590C298 590 368 630 368 690V860"
-            stroke="#7a1c2e"
-            strokeWidth="0.95"
-            opacity="0.08"
-          />
-        </svg>
+            {/* Subtle Art-Deco Champagne Arch */}
+            <svg
+              className="bg-arch-svg"
+              viewBox="0 0 420 900"
+              preserveAspectRatio="xMidYMid slice"
+              fill="none"
+            >
+              <path
+                d="M38 280V132C38 66 115 24 210 24C305 24 382 66 382 132V280"
+                stroke="#7a1c2e"
+                strokeWidth="1.05"
+                opacity="0.09"
+              />
+              <path
+                d="M68 280V140C68 86 132 50 210 50C288 50 352 86 352 140V280"
+                stroke="#c9993f"
+                strokeWidth="1.1"
+                opacity="0.24"
+              />
+              <path
+                className="bg-arch-glint"
+                d="M38 280V132C38 66 115 24 210 24C305 24 382 66 382 132V280"
+                stroke="#c9993f"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                opacity="0.56"
+              />
+              <polygon
+                points="210,370 250,410 210,450 170,410"
+                stroke="#c9993f"
+                strokeWidth="0.9"
+                opacity="0.18"
+              />
+              <path
+                d="M52 860V690C52 630 122 590 210 590C298 590 368 630 368 690V860"
+                stroke="#7a1c2e"
+                strokeWidth="0.95"
+                opacity="0.08"
+              />
+            </svg>
+          </>
+        )}
       </div>
 
       <div className="main-content-flow">
@@ -1511,10 +1580,12 @@ END:VCARD`;
 
         .fixed-bg {
           position: fixed;
-          inset: 0;
+          top: 0;
+          left: 0;
           width: 100%;
           height: 100vh;
           height: 100lvh;
+          height: var(--bg-h, 100lvh);
           overflow: hidden;
 
           background:
@@ -1530,6 +1601,25 @@ END:VCARD`;
           -webkit-transform: translate3d(0, 0, 0);
           backface-visibility: hidden;
           contain: strict;
+        }
+
+        .fixed-bg-img {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center center;
+          display: block;
+          user-select: none;
+          -webkit-user-drag: none;
+        }
+
+        .fixed-bg-scrim {
+          position: absolute;
+          inset: 0;
+          background: rgba(248, 241, 234, 0.18);
+          pointer-events: none;
         }
 
         .bg-aurora {
