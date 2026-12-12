@@ -793,30 +793,14 @@ END:VCARD`;
 
       {/* =========================================
           MODERN 5-STAR HOTEL NAVY & ICE-PEARL AMBIENT BACKGROUND
-          (Architectural Spotlight Beams + Floating Chandelier Bokeh + Art-Deco Arch Glint)
+          (Lightweight 60fps GPU-Friendly: Soft Orbs + Silk Sheen + Art-Deco Arch)
           ========================================= */}
       <div className="fixed-bg" aria-hidden="true">
-        {/* Soft Luxury Hotel Ambient Spotlight Beams */}
-        <span className="bg-spotlight bg-spotlight-left"></span>
-        <span className="bg-spotlight bg-spotlight-right"></span>
-
-        {/* Soft Drifting Sapphire & Champagne Mist Orbs */}
         <span className="bg-aurora bg-aurora-top"></span>
-        <span className="bg-aurora bg-aurora-mid"></span>
         <span className="bg-aurora bg-aurora-bottom"></span>
-
-        {/* Diagonal Satin Glass Sheen */}
         <span className="bg-glass-sheen"></span>
 
-        {/* Floating Luxury Chandelier & Coastal Bokeh Motes */}
-        <span className="bg-mote mote-1"></span>
-        <span className="bg-mote mote-2"></span>
-        <span className="bg-mote mote-3"></span>
-        <span className="bg-mote mote-4"></span>
-        <span className="bg-mote mote-5"></span>
-        <span className="bg-mote mote-6"></span>
-
-        {/* Modern Art-Deco Boutique Hotel Arch & Diamond Lattice */}
+        {/* Modern Art-Deco Boutique Hotel Arch */}
         <svg
           className="bg-arch-svg"
           viewBox="0 0 420 900"
@@ -843,7 +827,7 @@ END:VCARD`;
             stroke="#c5a265"
             strokeWidth="1.8"
             strokeLinecap="round"
-            opacity="0.62"
+            opacity="0.58"
           />
           {/* Subtle Art-Deco Side Framing Lines */}
           <line
@@ -877,14 +861,6 @@ END:VCARD`;
             stroke="#0f2347"
             strokeWidth="0.95"
             opacity="0.08"
-          />
-          <path
-            className="bg-arch-glint glint-reverse"
-            d="M52 860V690C52 630 122 590 210 590C298 590 368 630 368 690V860"
-            stroke="#3b82f6"
-            strokeWidth="1.6"
-            strokeLinecap="round"
-            opacity="0.34"
           />
         </svg>
       </div>
@@ -1520,7 +1496,7 @@ END:VCARD`;
       </div>
 
       <style jsx global>{`
-        @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+        @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
 
         /* =========================================
            THE PATEL VILLA — DWARKA, GUJARAT
@@ -1539,8 +1515,8 @@ END:VCARD`;
           --muted: #566885;
           --border: rgba(15, 35, 71, 0.13);
           --line: #d4e0f0;
-          --surface: rgba(255, 255, 255, 0.88);
-          --shadow: 0 14px 38px rgba(8, 21, 46, 0.08);
+          --surface: rgba(255, 255, 255, 0.97);
+          --shadow: 0 12px 32px rgba(8, 21, 46, 0.08);
         }
 
         html,
@@ -1554,7 +1530,7 @@ END:VCARD`;
         }
 
         /* =========================================
-           MODERN 5-STAR HOTEL AMBIENT SPOTLIGHT & BOKEH BACKGROUND
+           LIGHTWEIGHT 60FPS NAVY & ICE-PEARL BACKGROUND
            ========================================= */
 
         .fixed-bg {
@@ -1565,12 +1541,10 @@ END:VCARD`;
           height: 100lvh;
           overflow: hidden;
 
-          background: linear-gradient(
-            165deg,
-            #f3f7fd 0%,
-            #ffffff 45%,
-            #e8f0fa 100%
-          );
+          background:
+            radial-gradient(ellipse at 12% 8%, rgba(147, 186, 240, 0.28) 0%, transparent 48%),
+            radial-gradient(ellipse at 92% 44%, rgba(230, 202, 150, 0.26) 0%, transparent 46%),
+            linear-gradient(165deg, #f3f7fd 0%, #ffffff 48%, #e8f0fa 100%);
 
           z-index: 0;
           pointer-events: none;
@@ -1581,206 +1555,65 @@ END:VCARD`;
           contain: strict;
         }
 
-        /* Architectural Hotel Lobby Spotlight Cones */
-        .bg-spotlight {
+        .fixed-bg::before {
+          content: "";
           position: absolute;
-          top: -12%;
-          width: 260px;
-          height: 68vh;
-          pointer-events: none;
-          will-change: transform, opacity;
-        }
-
-        .bg-spotlight-left {
-          left: -40px;
-          background: linear-gradient(
-            180deg,
-            rgba(30, 64, 122, 0.14) 0%,
-            rgba(197, 162, 101, 0.08) 48%,
-            transparent 100%
+          inset: 0;
+          background-image: radial-gradient(
+            rgba(15, 35, 71, 0.07) 1px,
+            transparent 1px
           );
-          clip-path: polygon(30% 0%, 62% 0%, 100% 100%, 0% 100%);
-          animation: spotlightSwayLeft 11s ease-in-out infinite alternate;
-        }
-
-        .bg-spotlight-right {
-          right: -40px;
-          background: linear-gradient(
-            180deg,
-            rgba(197, 162, 101, 0.16) 0%,
-            rgba(37, 99, 235, 0.08) 48%,
-            transparent 100%
-          );
-          clip-path: polygon(38% 0%, 70% 0%, 100% 100%, 0% 100%);
-          animation: spotlightSwayRight 13s ease-in-out infinite alternate;
-        }
-
-        @keyframes spotlightSwayLeft {
-          0% {
-            transform: translate3d(0, 0, 0) rotate(-4deg);
-            opacity: 0.72;
-          }
-          100% {
-            transform: translate3d(24px, 0, 0) rotate(4deg);
-            opacity: 1;
-          }
-        }
-
-        @keyframes spotlightSwayRight {
-          0% {
-            transform: translate3d(0, 0, 0) rotate(4deg);
-            opacity: 0.75;
-          }
-          100% {
-            transform: translate3d(-24px, 0, 0) rotate(-4deg);
-            opacity: 1;
-          }
+          background-size: 26px 26px;
         }
 
         .bg-aurora {
           position: absolute;
           border-radius: 50%;
-          will-change: transform;
-          animation: auroraDrift 12s ease-in-out infinite alternate;
+          opacity: 0.48;
+          animation: auroraDrift 11s ease-in-out infinite alternate;
         }
 
         .bg-aurora-top {
-          width: 440px;
-          height: 440px;
-          top: -175px;
-          left: -130px;
+          width: 380px;
+          height: 380px;
+          top: -150px;
+          right: -135px;
           background: radial-gradient(
             circle,
-            rgba(147, 186, 240, 0.45) 0%,
-            rgba(147, 186, 240, 0.14) 52%,
-            transparent 74%
-          );
-        }
-
-        .bg-aurora-mid {
-          width: 420px;
-          height: 420px;
-          top: 24%;
-          right: -180px;
-          background: radial-gradient(
-            circle,
-            rgba(230, 202, 150, 0.42) 0%,
-            rgba(230, 202, 150, 0.12) 50%,
+            rgba(230, 202, 150, 0.46) 0%,
+            rgba(230, 202, 150, 0.14) 50%,
             transparent 72%
           );
-          animation-duration: 14s;
-          animation-delay: -3.5s;
         }
 
         .bg-aurora-bottom {
-          width: 410px;
-          height: 410px;
-          bottom: -140px;
-          left: -120px;
+          width: 380px;
+          height: 380px;
+          bottom: 4%;
+          left: -175px;
           background: radial-gradient(
             circle,
-            rgba(130, 174, 232, 0.4) 0%,
-            rgba(227, 201, 148, 0.14) 52%,
-            transparent 74%
+            rgba(147, 186, 240, 0.46) 0%,
+            rgba(147, 186, 240, 0.14) 50%,
+            transparent 72%
           );
-          animation-duration: 15s;
-          animation-delay: -7s;
+          animation-delay: -4.5s;
         }
 
         .bg-glass-sheen {
           position: absolute;
-          top: -35%;
-          left: -45%;
-          width: 190%;
-          height: 170%;
+          top: -30%;
+          left: -40%;
+          width: 180%;
+          height: 160%;
           background: linear-gradient(
-            122deg,
+            120deg,
             transparent 36%,
-            rgba(255, 255, 255, 0.88) 48%,
-            rgba(191, 214, 246, 0.25) 52%,
+            rgba(255, 255, 255, 0.78) 48%,
+            rgba(191, 214, 246, 0.22) 52%,
             transparent 64%
           );
-          will-change: transform;
           animation: silkSheen 14s ease-in-out infinite alternate;
-        }
-
-        /* Floating Luxury Hotel Bokeh Motes */
-        .bg-mote {
-          position: absolute;
-          border-radius: 50%;
-          will-change: transform, opacity;
-          animation: moteRise 11s ease-in-out infinite;
-        }
-
-        .mote-1 {
-          width: 8px;
-          height: 8px;
-          left: 14%;
-          bottom: 12%;
-          background: radial-gradient(circle, #e3c994 0%, transparent 72%);
-          animation-duration: 10s;
-        }
-
-        .mote-2 {
-          width: 11px;
-          height: 11px;
-          right: 18%;
-          bottom: 24%;
-          background: radial-gradient(circle, #93bdf5 0%, transparent 72%);
-          animation-duration: 12.5s;
-          animation-delay: -2.5s;
-        }
-
-        .mote-3 {
-          width: 7px;
-          height: 7px;
-          left: 28%;
-          bottom: 42%;
-          background: radial-gradient(circle, #c5a265 0%, transparent 72%);
-          animation-duration: 9.5s;
-          animation-delay: -4s;
-        }
-
-        .mote-4 {
-          width: 12px;
-          height: 12px;
-          right: 12%;
-          bottom: 58%;
-          background: radial-gradient(circle, #e3c994 0%, transparent 72%);
-          animation-duration: 13.5s;
-          animation-delay: -6s;
-        }
-
-        .mote-5 {
-          width: 9px;
-          height: 9px;
-          left: 10%;
-          bottom: 66%;
-          background: radial-gradient(circle, #7aa8eb 0%, transparent 72%);
-          animation-duration: 11.5s;
-          animation-delay: -1.8s;
-        }
-
-        .mote-6 {
-          width: 8px;
-          height: 8px;
-          right: 28%;
-          bottom: 8%;
-          background: radial-gradient(circle, #c5a265 0%, transparent 72%);
-          animation-duration: 10.5s;
-          animation-delay: -5.2s;
-        }
-
-        @keyframes moteRise {
-          0%,
-          100% {
-            transform: translate3d(0, 0, 0) scale(0.85);
-            opacity: 0.25;
-          }
-          50% {
-            transform: translate3d(10px, -46px, 0) scale(1.2);
-            opacity: 0.85;
-          }
         }
 
         .bg-arch-svg {
@@ -1792,13 +1625,8 @@ END:VCARD`;
         }
 
         .bg-arch-glint {
-          stroke-dasharray: 60 660;
-          animation: archGlintMove 6.8s linear infinite;
-        }
-
-        .bg-arch-glint.glint-reverse {
-          animation-duration: 8.2s;
-          animation-direction: reverse;
+          stroke-dasharray: 56 664;
+          animation: archGlintMove 7s linear infinite;
         }
 
         @keyframes archGlintMove {
@@ -1821,7 +1649,7 @@ END:VCARD`;
             transform: translate3d(0, 0, 0) scale(1);
           }
           100% {
-            transform: translate3d(20px, 26px, 0) scale(1.09);
+            transform: translate3d(16px, 22px, 0) scale(1.06);
           }
         }
 
@@ -2408,7 +2236,7 @@ END:VCARD`;
         }
 
         /* =========================================
-           SECTION BOXES (Frosted Ice-Pearl Luxury Glass Cards)
+           SECTION BOXES (Crisp Ice-Pearl Luxury Cards — Zero Blur Lag)
            ========================================= */
 
         .signature-review-box,
@@ -2417,14 +2245,9 @@ END:VCARD`;
         .embedded-map-card {
           position: relative;
           background: var(--surface);
-          backdrop-filter: blur(12px);
-          -webkit-backdrop-filter: blur(12px);
-          border: 1px solid rgba(255, 255, 255, 0.88);
-          box-shadow:
-            var(--shadow),
-            0 0 0 1px var(--border),
-            inset 0 1px 0 #ffffff;
-          animation: cardAppear 0.65s ease both;
+          border: 1px solid var(--border);
+          box-shadow: var(--shadow), inset 0 1px 0 #ffffff;
+          animation: cardAppear 0.6s ease both;
         }
 
         .signature-review-box::before,
