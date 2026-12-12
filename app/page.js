@@ -933,43 +933,46 @@ END:VCARD`;
               </span>
             )}
           </div>
+        </div>
 
+        {/* Premium Shining Header Plaque (High-Contrast over Photo Background) */}
+        <div className="brand-hero-plaque">
           <h1 className="brand-main-title">{CLIENT_CONFIG.businessName}</h1>
+
+          <p className="brand-serif-subtitle">{CLIENT_CONFIG.subHeading}</p>
+
+          {/* Coastal Sunset & Villa Divider */}
+          <div className="royal-shahi-divider">
+            <span className="divider-line"></span>
+            <span className="divider-crest" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 20"
+                width="19"
+                height="16"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M12 4v2M5.6 6.6l1.4 1.4M18.4 6.6L17 8" />
+                <path d="M7 13a5 5 0 0 1 10 0" />
+                <path d="M3 16h18" />
+              </svg>
+            </span>
+            <span className="divider-line"></span>
+          </div>
+
+          <div className="stars-cluster" aria-hidden="true">
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+          </div>
+
+          <p className="experience-tracker-title">SHARE YOUR EXPERIENCE</p>
         </div>
-
-        <p className="brand-serif-subtitle">{CLIENT_CONFIG.subHeading}</p>
-
-        {/* Coastal Sunset & Villa Divider */}
-        <div className="royal-shahi-divider">
-          <span className="divider-line"></span>
-          <span className="divider-crest" aria-hidden="true">
-            <svg
-              viewBox="0 0 24 20"
-              width="19"
-              height="16"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M12 4v2M5.6 6.6l1.4 1.4M18.4 6.6L17 8" />
-              <path d="M7 13a5 5 0 0 1 10 0" />
-              <path d="M3 16h18" />
-            </svg>
-          </span>
-          <span className="divider-line"></span>
-        </div>
-
-        <div className="stars-cluster" aria-hidden="true">
-          <span>★</span>
-          <span>★</span>
-          <span>★</span>
-          <span>★</span>
-          <span>★</span>
-        </div>
-
-        <p className="experience-tracker-title">SHARE YOUR EXPERIENCE</p>
 
         {/* Filter Chips */}
         <div className="floating-pills-cloud">
@@ -1915,7 +1918,7 @@ END:VCARD`;
 
         .brand-medallion-badge {
           margin-top: 2px;
-          margin-bottom: 2px;
+          margin-bottom: 0;
           display: flex;
           flex-direction: column;
           align-items: center;
@@ -1930,7 +1933,7 @@ END:VCARD`;
           overflow: visible;
           display: grid;
           place-items: center;
-          margin: 8px 0 18px;
+          margin: 8px 0 14px;
           will-change: transform;
           animation: floatLogo 3.5s ease-in-out infinite;
           border: 1.5px solid #e3bf78;
@@ -1942,56 +1945,176 @@ END:VCARD`;
           transition: transform 0.2s ease;
         }
 
-        .logo-circle-container::after {
+        /* =========================================
+           SHINING LUXURY HEADER PLAQUE (Crisp over Photo BG)
+           ========================================= */
+
+        .brand-hero-plaque {
+          position: relative;
+          overflow: hidden;
+          width: 100%;
+          box-sizing: border-box;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          padding: 13px 16px 11px;
+          margin: 0 0 11px;
+          border-radius: 20px;
+          background: linear-gradient(
+            180deg,
+            rgba(255, 253, 250, 0.94) 0%,
+            rgba(250, 241, 229, 0.93) 100%
+          );
+          border: 1.5px solid rgba(201, 153, 63, 0.72);
+          box-shadow:
+            0 10px 24px rgba(74, 15, 26, 0.2),
+            0 0 0 3px rgba(255, 253, 250, 0.42),
+            inset 0 1.5px 1.5px rgba(255, 255, 255, 0.98);
+        }
+
+        .brand-hero-plaque::before {
           content: "";
           position: absolute;
-          inset: -12px;
-          border: 1px dashed rgba(201, 153, 63, 0.45);
-          border-radius: 50%;
-          pointer-events: none;
-        }
-
-        .logo-circle-container:active {
-          transform: scale(0.96);
-        }
-
-        .logo-img {
+          top: 0;
+          left: 0;
           width: 100%;
-          height: 100%;
-          object-fit: cover;
-          border-radius: 50%;
-          display: block;
-          user-select: none;
-          -webkit-user-drag: none;
+          height: 3.5px;
+          background: linear-gradient(
+            90deg,
+            #7a1c2e 0%,
+            #7a1c2e 50%,
+            #c9993f 50%,
+            #c9993f 100%
+          );
         }
 
-        .logo-monogram {
-          font-family: "Playfair Display", Georgia, serif;
-          font-size: 32px;
-          font-weight: 800;
-          letter-spacing: 1px;
-          color: #fff3dc;
+        .brand-hero-plaque::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          width: 38%;
+          background: linear-gradient(
+            100deg,
+            transparent,
+            rgba(255, 255, 255, 0.52),
+            rgba(227, 191, 120, 0.22),
+            transparent
+          );
+          pointer-events: none;
+          will-change: transform;
+          animation: plaqueShine 4.8s ease-in-out infinite;
         }
 
-        @keyframes floatLogo {
+        @keyframes plaqueShine {
           0%,
-          100% {
-            transform: translate3d(0, 0, 0);
+          58% {
+            transform: translate3d(-160%, 0, 0) skewX(-20deg);
           }
-          50% {
-            transform: translate3d(0, -6px, 0);
+          100% {
+            transform: translate3d(380%, 0, 0) skewX(-20deg);
           }
         }
 
         .brand-main-title {
+          position: relative;
+          z-index: 1;
           font-family: "Playfair Display", Georgia, serif;
-          font-size: 25px;
+          font-size: 24px;
           line-height: 1.15;
           font-weight: 800;
           color: var(--brand-dark);
-          margin: 0 0 4px;
+          margin: 2px 0 4px;
           letter-spacing: 0.2px;
-          text-shadow: 0 1px 2px rgba(255, 252, 245, 0.6);
+        }
+
+        .brand-serif-subtitle {
+          position: relative;
+          z-index: 1;
+          font-family: "Playfair Display", Georgia, serif;
+          font-style: italic;
+          font-size: 12px;
+          font-weight: 700;
+          color: #9e6e18;
+          margin: 0 0 4px;
+        }
+
+        .royal-shahi-divider {
+          position: relative;
+          z-index: 1;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 82%;
+          margin: 2px auto 5px;
+          gap: 10px;
+        }
+
+        .divider-line {
+          flex: 1;
+          height: 1px;
+          background: linear-gradient(90deg, transparent, #c9993f, transparent);
+        }
+
+        .divider-crest {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          color: var(--brand);
+          animation: crestPulse 3s ease-in-out infinite;
+        }
+
+        @keyframes crestPulse {
+          0%,
+          100% {
+            transform: scale(1);
+            opacity: 0.85;
+          }
+          50% {
+            transform: scale(1.1);
+            opacity: 1;
+          }
+        }
+
+        .stars-cluster {
+          position: relative;
+          z-index: 1;
+          display: flex;
+          gap: 4px;
+          color: #c99124;
+          font-size: 14.5px;
+          line-height: 1;
+          margin: 0 0 4px;
+          text-shadow: 0 1px 2px rgba(201, 153, 63, 0.35);
+        }
+
+        .chip-hint {
+          display: inline-block;
+          text-align: center;
+          font-size: 10px;
+          font-weight: 700;
+          color: #5a1d28;
+          background: rgba(255, 253, 250, 0.93);
+          border: 1px solid rgba(201, 153, 63, 0.6);
+          border-radius: 999px;
+          padding: 3.5px 13px;
+          box-shadow: 0 4px 10px rgba(74, 15, 26, 0.14);
+          margin: 4px 0 9px;
+        }
+
+        .experience-tracker-title {
+          position: relative;
+          z-index: 1;
+          display: inline-block;
+          font-size: 8.5px;
+          font-weight: 800;
+          letter-spacing: 2px;
+          color: var(--brand);
+          text-transform: uppercase;
+          margin: 0 auto;
+          padding: 0 10px 2px;
+          border-bottom: 1px solid rgba(201, 153, 63, 0.48);
         }
 
         .brand-serif-subtitle {
